@@ -57,6 +57,7 @@ This repository accompanies our survey on **World Action Models (WAMs)** — the
 
 ## 🔔 News
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - **[2026-07-01]**  We are excited to share that the repository has surpassed 1,000 stars. Thank you all for your support!
 
 - **[2026-06-24]**  Added the community discussion group QR code, and everyone is welcome to join and exchange ideas. (Use the QR code above or check [Feishu/Lark](https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=6d8ucf9a-002a-491c-bf89-0d47020baabf))
