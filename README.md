@@ -348,6 +348,9 @@ This repository accompanies our survey on **World Action Models (WAMs)** — the
 - **JEV-WAM**: "JEV-WAM: In-Context Learning from Human Ego Demonstrations", arXiv 2026. ![](https://img.shields.io/badge/Multi--Dit-9f1239) ![](https://img.shields.io/badge/Hidden--State-fb7185)
   [[📄 Paper](https://arxiv.org/pdf/2612.09104)] [[🌍 Webpage](https://primorlee.github.io/JEV-WAM/)] [[💻 Code](https://github.com/primorLee/JEV-WAM)]
 
+- **I-WAM**: "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens", arXiv 2026. ![](https://img.shields.io/badge/Multi--Dit-9f1239) ![](https://img.shields.io/badge/Hidden--State-fb7185)
+  [[📄 Paper](https://arxiv.org/pdf/2612.21000)] [[🌍 Webpage](https://primorlee.github.io/I-WAM/)] [[💻 Code](https://github.com/primorLee/I-WAM)]
+
 ## World Model for VLA
 
 ### World Model for Imitation Learning
